@@ -1,8 +1,17 @@
 {
   "source": "https://www.facebook.com/people/Le-Cercle-des-Joueurs-Paresseux/61553506266229/",
-  "updated_at": "2026-11-28T03:20:18.593Z",
-  "scrape_status": "no-new-public-post-detected",
+  "updated_at": "2026-11-28T14:11:50.737Z",
+  "scrape_status": "ok",
   "posts": [
+    {
+      "id": "2f0484b371f09b79",
+      "date": "2026-11-28T14:11:50.737Z",
+      "text": "Moon colony bloodbath, Terra mystica, et invocation! C était le menu de vendredi soir !… En",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02UHgCekMUgkMZm5YfzS4mf355fug4oda3pdJapGm4gitikHVqk4LSQvJU6aR1o4B9l&id=61553506266229",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/925735217_122272900076116875_4038109019765107592_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mALwx4uzh6kQ7kNvwHlw4qS&_nc_oc=AdrwCvZbDgJS3-eSB2AFZi4huotMhIv8iFDIozso4yBf3k2Gx4e4vhSCdA_tK389dgY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=P9J8JWiWk6QuUTGyf1SLJw&_nc_ss=7b389&oh=00_AQXAeNqPSzPsquihY7C963rXJMgjZMOfTigqEIOHzz7yVA&oe=6B10B7D4",
+      "local_image": "assets/actualites/facebook-2f0484b371f09b79.jpg",
+      "text_source": "facebook-message-selector"
+    },
     {
       "id": "21cab277301e4dbc",
       "date": "2026-11-27T19:58:26.491Z",
