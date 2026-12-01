@@ -131,13 +131,32 @@ function pageHtml(items,n,total) {
 const pages=Math.max(1,Math.ceil(cards.length/NEWS_PER_PAGE));
 for(const f of fs.readdirSync(ROOT)) if(/^actualites-page-\d+\.html$/i.test(f)) fs.unlinkSync(path.join(ROOT,f));
 for(let n=1;n<=pages;n++) fs.writeFileSync(path.join(ROOT,pageFile(n)),pageHtml(cards.slice((n-1)*NEWS_PER_PAGE,n*NEWS_PER_PAGE),n,pages),"utf8");
-let sitemap=fs.existsSync(SITEMAP_FILE)?fs.readFileSync(SITEMAP_FILE,"utf8"):`<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>`;
-sitemap=sitemap.replace(/<url>\s*<loc>https:\/\/lcdjp\.github\.io\/Lecercledesjoueursparesseux\/actualites\/.*?<\/url>/gs,"").replace(/<url>\s*<loc>https:\/\/lcdjp\.github\.io\/Lecercledesjoueursparesseux\/actualites-page-\d+\.html<\/loc>.*?<\/url>/gs,"");
-const pageUrls=Array.from({length:pages},(_,i)=>`<url><loc>${BASE_URL}${pageFile(i+1)}</loc></url>`).join("\
-");
-sitemap=sitemap.replace("</urlset>",`${pageUrls}\
-${urls.join("\
-")}\
-</urlset>`);
-fs.writeFileSync(SITEMAP_FILE,sitemap,"utf8");
+// Reconstruit le sitemap à chaque exécution pour éviter l'accumulation de doublons.
+// On conserve les pages fixes déjà présentes, puis on ajoute les archives et articles actuels.
+const previousSitemap = fs.existsSync(SITEMAP_FILE)
+ ? fs.readFileSync(SITEMAP_FILE, "utf8")
+ : "";
+const staticUrls = [];
+for (const match of previousSitemap.matchAll(/<url>\s*<loc>(.*?)<\/loc>[\s\S]*?<\/url>/g)) {
+ const loc = match[1].trim();
+ const isGeneratedNews = loc === `${BASE_URL}actualites.html`
+  || /^https:\/\/lcdjp\.github\.io\/Lecercledesjoueursparesseux\/actualites-page-\d+\.html$/.test(loc)
+  || loc.startsWith(`${BASE_URL}actualites/`);
+ if (!isGeneratedNews && loc.startsWith(BASE_URL) && !staticUrls.includes(loc)) {
+  staticUrls.push(loc);
+ }
+}
+const generatedUrls = [
+ ...Array.from({ length: pages }, (_, i) => `${BASE_URL}${pageFile(i + 1)}`),
+ ...urls.map(entry => {
+  const match = entry.match(/<loc>(.*?)<\/loc>/);
+  return match ? match[1] : "";
+ })
+].filter(Boolean);
+const allUrls = [...new Set([...staticUrls, ...generatedUrls])];
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n`
+ + `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
+ + allUrls.map(loc => `  <url><loc>${escapeHtml(loc)}</loc></url>`).join("\n")
+ + `\n</urlset>\n`;
+fs.writeFileSync(SITEMAP_FILE, sitemap, "utf8");
 console.log(`Actualités générées : ${unique.length} publications uniques, ${pages} page(s).`);
