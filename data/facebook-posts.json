@@ -1,8 +1,17 @@
 {
   "source": "https://www.facebook.com/people/Le-Cercle-des-Joueurs-Paresseux/61553506266229/",
-  "updated_at": "2026-12-04T19:43:49.049Z",
-  "scrape_status": "no-new-public-post-detected",
+  "updated_at": "2026-12-04T23:56:44.636Z",
+  "scrape_status": "ok",
   "posts": [
+    {
+      "id": "c594ee14af2ca536",
+      "date": "2026-12-04T23:56:44.636Z",
+      "text": "À la recherche d un cadeau ludique ? Un doute sur un jeu ? Besoin de conseils ou d avis de joueurs ? Vendredi prochain, ce sera l occasion parfaite pour répondre à tout… En",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0B8T4yQkUHC2avXC46BNRfLh6ZUEwEnairpv7MUm8bg61ohHXL8acRrTPnqRK8rvjl&id=61553506266229",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/929193662_122273709950116875_3702742563721678046_n.jpg?stp=dst-jpg_tt6&cstp=mx1026x1285&ctp=s640x640&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=dCTRLAOW99sQ7kNvwGoGbqF&_nc_oc=AdrEoRVzciqct8yv93B6WwJDqHB_itryeX996MFI0qLF9goxK4gfHYrMEE-8E6s_MOQ&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=gv2OXpF-90lU-RT9bAhcIQ&_nc_ss=7b389&oh=00_AQUVTvU1KHZBi_C5HKGRkVSHhscGiNbLOhNxJtHXIn6MFA&oe=6B1930E6",
+      "local_image": "assets/actualites/facebook-c594ee14af2ca536.jpg",
+      "text_source": "facebook-message-selector"
+    },
     {
       "id": "164d7c355286e1d7",
       "date": "2026-12-03T18:50:59.834Z",
