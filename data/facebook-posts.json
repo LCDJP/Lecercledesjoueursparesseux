@@ -1,8 +1,17 @@
 {
   "source": "https://www.facebook.com/people/Le-Cercle-des-Joueurs-Paresseux/61553506266229/",
-  "updated_at": "2026-12-06T19:16:53.310Z",
-  "scrape_status": "no-new-public-post-detected",
+  "updated_at": "2026-12-06T23:25:07.199Z",
+  "scrape_status": "ok",
   "posts": [
+    {
+      "id": "d31074543c803519",
+      "date": "2026-12-06T23:25:07.199Z",
+      "text": "On a retrouvé la 11ème légion !!! I think I found a new army… #warhammer40k #warhammer #warhammercommunity… En",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02D9QyMiT8p1QkTYU9SEBdMQ6y6ewZtPdd9BpGyRNDDZdCqYUz25zGniXcV3NzXbUfl&id=61553506266229",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t15.5256-10/906554879_1590725023096091_5446470614854269980_n.jpg?stp=dst-jpg_tt6&cstp=mx828x1792&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=ADOSLVx6PHgQ7kNvwGdoNAK&_nc_oc=AdoAqSRlpfGM17IRUgBoyH5WqVMtaZdhCYffmVHmXAl36QirNtNZGs5WNlxdw099iZ0&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=UdanxqZSUBX3-ZBO0PNKUg&_nc_ss=7b389&oh=00_AQV7i-4Ljxa-9LyhvgfCw8sHetfjP6JjTan02JyjUnmSJA&oe=6B1BBFB6",
+      "local_image": "assets/actualites/facebook-d31074543c803519.jpg",
+      "text_source": "facebook-message-selector"
+    },
     {
       "id": "7acb82a2af6a9719",
       "date": "2026-12-05T19:15:35.968Z",
