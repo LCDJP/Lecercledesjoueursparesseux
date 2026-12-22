@@ -1,8 +1,17 @@
 {
   "source": "https://www.facebook.com/people/Le-Cercle-des-Joueurs-Paresseux/61553506266229/",
-  "updated_at": "2026-12-21T23:37:41.732Z",
-  "scrape_status": "no-new-public-post-detected",
+  "updated_at": "2026-12-22T02:41:57.873Z",
+  "scrape_status": "ok",
   "posts": [
+    {
+      "id": "7f7f712126768c90",
+      "date": "2026-12-22T02:41:57.873Z",
+      "text": "Encore une soirée bien remplie ce vendredi !… En",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02jYwub6hpuzdZFSomkpTyRnrW1BdRgxHj3qub5vyb3oSxvvjs3L6PgpmEhSEPzbtEl&id=61553506266229",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/935412860_122275545704116875_7577216773404341773_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=j-4pGQI9FzsQ7kNvwHs_eGp&_nc_oc=AdojUKTPRU_J0aqylgBlslDvOpvs_XkVQfm0ikxjSnbLNfcxhdOR-FmMjqpiW2Kwusc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=SXZlaYBLnDzK7n4XdmxtFg&_nc_ss=7f389&oh=00_AQX6S1bSQ1G40HSv0wNvVynL9vYCNwvTuh1CcDhN60stCA&oe=6B2FC208",
+      "local_image": "assets/actualites/facebook-7f7f712126768c90.jpg",
+      "text_source": "facebook-message-selector"
+    },
     {
       "id": "90d226f0b40ffd20",
       "date": "2026-12-21T20:15:15.837Z",
